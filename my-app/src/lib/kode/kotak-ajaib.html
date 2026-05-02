@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background-color: #ffffff;
+    }
+
+    #kotak {
+      width: 150px;
+      height: 150px;
+      background: blue;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    button {
+      padding: 12px 24px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 8px;
+      border: 2px solid #333;
+      background-color: #f0f0f0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="kotak"></div>
+  <button onclick="ubahWarna()">Ganti Warna!</button>
+
+  <script>
+    function ubahWarna() {
+      let k = document.getElementById("kotak");
+      if (k.style.background === "red") {
+        k.style.background = "blue";
+      } else {
+        k.style.background = "red";
+      }
+    }
+  </script>
+
+</body>
+
+</html>

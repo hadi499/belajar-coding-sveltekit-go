@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Robot Penyapa</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #fffacd;
+      margin-top: 80px;
+    }
+
+    #pesan_robot {
+      font-size: 30px;
+      color: purple;
+      margin-top: 30px;
+      font-weight: bold;
+    }
+
+    button {
+      background-color: #8a2be2;
+      color: white;
+      padding: 15px 30px;
+      border-radius: 10px;
+      border: none;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #9932cc;
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <h2>🤖 3. Robot Penyapa 🤖</h2>
+  <button onclick="ajakKenalan()">Tekan untuk Kenalan</button>
+
+  <div id="pesan_robot"></div>
+
+  <script>
+    function ajakKenalan() {
+
+      let namaKamu = prompt("Halo! Namaku Robot. Siapa namamu?");
+
+      if (namaKamu != null && namaKamu != "") {
+
+        document.getElementById("pesan_robot").innerText = "Salam kenal, " + namaKamu + "! Selamat belajar membuat program!";
+      } else {
+
+        document.getElementById("pesan_robot").innerText = "Yah, kamu belum menyebutkan namamu...";
+      }
+    }
+  </script>
+
+</body>
+
+</html>

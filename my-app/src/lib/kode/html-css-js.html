@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Contoh Sederhana</title>
+  <style>
+    /* CSS */
+    body {
+      font-family: Arial;
+      text-align: center;
+    }
+
+    button {
+      background-color: blue;
+      color: white;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HTML -->
+  <h1 id="teks">Halo Dunia!</h1>
+  <button onclick="ubahTeks()">Klik Saya</button>
+
+  <script>
+    // JavaScript
+    function ubahTeks() {
+      document.getElementById("teks").innerHTML = "Teks berubah!";
+    }
+  </script>
+
+</body>
+
+</html>

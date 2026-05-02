@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Game Kumpulkan Poin</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      text-align: center;
+      background-color: #f0f8ff;
+      padding: 50px;
+    }
+
+    #skor {
+      font-size: 60px;
+      color: #ff4500;
+      font-weight: bold;
+      margin: 20px 0;
+    }
+
+    .tombol-klik {
+      font-size: 24px;
+      padding: 15px 40px;
+      background-color: #32cd32;
+      /* Hijau terang */
+      color: white;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      box-shadow: 0px 5px 0px #228b22;
+    }
+
+    .tombol-klik:active {
+      transform: translateY(5px);
+      box-shadow: 0px 0px 0px #228b22;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>2. Game Ketangkasan Klik!</h2>
+  <p>Berapa banyak poin yang bisa kamu kumpulkan?</p>
+
+  <div id="skor">0</div>
+  <button class="tombol-klik" onclick="tambahPoin()">KLIK AKU!</button>
+
+  <script>
+
+    let nilaiSkor = 0;
+
+    function tambahPoin() {
+      nilaiSkor = nilaiSkor + 1;
+      document.getElementById("skor").innerText = nilaiSkor;
+    }
+  </script>
+
+</body>
+
+</html>
